@@ -66,8 +66,20 @@ I bridge theoretical machine learning with production-oriented engineering—mov
 ### GitHub Overview
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shubh593&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Shubham's GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubh593&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubh593&theme=github_dark" alt="Shubham's GitHub Profile Details" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubh593&theme=github_dark" alt="Shubham's GitHub Stats" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shubh593&theme=github_dark" alt="Top Languages" height="175" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=shubh593&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" height="165" />
 </div>
 
 <div align="center">
